@@ -1,6 +1,6 @@
 To increase flexibility when managing thousands of Resources, Role Grants have
 been deprecated in favor of Access Rules, which allow you to grant access based
-on Resource Tags and Type. Role Grants will be removed from the Go SDK by March 31, 2022.
+on Resource Tags and Type. Role Grants will be removed from the Python SDK by March 31, 2022.
 
 The following examples demonstrate the deprecated Role Grants, Dynamic Access
 Rules with Tags and Resource Types, and Static Access Rules for backwards
